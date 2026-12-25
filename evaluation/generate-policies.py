@@ -51,7 +51,7 @@ class LibraryConfig(object):
     log_path: pathlib.Path
 
 
-# Parse the manifest file into a SystemConfig and and list of LibraryConfigs
+# Parse the manifest file into a SystemConfig and a list of LibraryConfigs
 def parse_manifest(manifest: pathlib.Path) -> Tuple[SystemConfig, List[LibraryConfig]]:
 
     with open(manifest, "rb") as manifest_file:
@@ -157,7 +157,7 @@ def generate_policy(
             generate_policy(librarycfg, systemcfg, mem)
 
 
-def print_libraries(librarycfs: List[LibraryConfig]) -> None:
+def print_libraries(librarycfgs: List[LibraryConfig]) -> None:
 
     for library in librarycfgs:
         print(library.name)

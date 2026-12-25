@@ -97,7 +97,7 @@ def compare_json_files(json_file1: str, json_file2: str) -> Dict[str, str]:
 def main():
     parser = argparse.ArgumentParser(
         description=(
-            "Compare two JSON files for representing PickleBall"
+            "Compare two JSON files representing PickleBall "
             "policies"))
     parser.add_argument(
         "file1",

@@ -1,7 +1,7 @@
 """
-Script for processing MaxHug models 
+Script for processing MalHug models 
 
-Can be run on specifically identified repositories (python3 maxhug.py --indir <path/to/models/parent/dir>)
+Can be run on specifically identified repositories (python3 malhug_trace.py --indir <path/to/models/parent/dir>)
 """
 from download_model import generate_trace, get_model_paths
 import argparse
@@ -101,7 +101,7 @@ def main():
     parser.add_argument(
         "--indir",
         help=(
-            "Parent directory where the MaxHug malicious models saved. "
+            "Parent directory where the MalHug malicious models are saved. "
         ),
     )
 
